@@ -1,13 +1,15 @@
 {
-  "scraped_at": "2026-12-04T14:20:55.546815Z",
+  "scraped_at": "2026-12-05T15:14:26.102057Z",
   "queries": [
     {
       "query": "boys toys for 3 year old",
       "niche": "toys",
-      "quality_score": 72.0,
+      "quality_score": 59.4,
       "result_count": 36,
-      "drift_items": [],
-      "drift_count": 0,
+      "drift_items": [
+        "Kids Non-Slip Grip Socks 6 Pairs for Boys and Girl"
+      ],
+      "drift_count": 1,
       "products": [
         {
           "title": "Toy Airplane Car Play Set for Boys 3 years with 4 Cars & Helicopter",
@@ -80,14 +82,14 @@
           "tsin": 91475740
         },
         {
-          "title": "Flatbed Engineering Truck Toy with Trailer for Kids 3-7 Years",
-          "slug": "flatbed-engineering-truck-toy-with-trailer-for-kids-3-7-years",
-          "price_display": "R 461",
-          "price_raw": 461,
+          "title": "Kids Golf Set Mini Exercise Toy Golf Toys for 3 4 5 6 Year Old Birthda",
+          "slug": "kids-golf-set-mini-exercise-toy-golf-toys-for-3-4-5-6-year-old-b",
+          "price_display": "From R 548",
+          "price_raw": 548,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
-          "tsin": 104890363
+          "tsin": 104208830
         }
       ]
     },
@@ -124,16 +126,16 @@
           "slug": "gaming-headset-with-microphone-for-xbox-one-ps4-ps5-pc-switch-ta",
           "price_display": "R 339",
           "price_raw": 499,
-          "rating": 4.7,
-          "reviews": 27,
+          "rating": 4.8,
+          "reviews": 28,
           "brand": "Redisson",
           "tsin": 98543328
         },
         {
           "title": "Cat Ear Bluetooth Headphones Headset Earphone for Kids & Adults",
           "slug": "cat-ear-bluetooth-headphones-headset-earphone-for-kids-adults",
-          "price_display": "From R 307",
-          "price_raw": 307,
+          "price_display": "From R 305",
+          "price_raw": 305,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -160,6 +162,16 @@
           "tsin": 98643050
         },
         {
+          "title": "Wireless Gaming Headset 40mm Gaming Headphones with Mic for PC PS5 Xbo",
+          "slug": "wireless-gaming-headset-40mm-gaming-headphones-with-mic-for-pc-p",
+          "price_display": "R 639",
+          "price_raw": 1000,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 104748310
+        },
+        {
           "title": "Gamer Headphones with Mic 50mm RGB Gaming Headset for PC",
           "slug": "gamer-headphones-with-mic-50mm-rgb-gaming-headset-for-pc",
           "price_display": "R 599",
@@ -168,16 +180,6 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 104842449
-        },
-        {
-          "title": "Wireless Gaming Headset 50mm Gaming Headphones RGB with Mic for PC PS5",
-          "slug": "wireless-gaming-headset-50mm-gaming-headphones-rgb-with-mic-for-",
-          "price_display": "R 399",
-          "price_raw": 499,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 104748435
         }
       ]
     },
@@ -212,12 +214,22 @@
         {
           "title": "1:32 Scale Lightning McQueen Alloy Diecast Model Car with Sound & Ligh",
           "slug": "1-32-scale-lightning-mcqueen-alloy-diecast-model-car-with-sound-",
-          "price_display": "From R 339",
-          "price_raw": 339,
+          "price_display": "From R 335",
+          "price_raw": 335,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 104846722
+        },
+        {
+          "title": "Red Die-Cast Model Car with Sunroof and Detailed Interior",
+          "slug": "red-die-cast-model-car-with-sunroof-and-detailed-interior",
+          "price_display": "R 318",
+          "price_raw": 578,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 105948350
         },
         {
           "title": "Maisto 1/24 MotoSounds Ferrari SF90 Stradale - Red",
@@ -230,14 +242,14 @@
           "tsin": 75943159
         },
         {
-          "title": "Red Die-Cast Model Car with Sunroof and Detailed Interior",
-          "slug": "red-die-cast-model-car-with-sunroof-and-detailed-interior",
-          "price_display": "R 318",
-          "price_raw": 578,
+          "title": "Red Alloy Racing Toy Car - 7.5 cm, Inertia Model",
+          "slug": "red-alloy-racing-toy-car-7-5-cm-inertia-model",
+          "price_display": "From R 233",
+          "price_raw": 233,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
-          "tsin": 105948350
+          "tsin": 106463108
         },
         {
           "title": "Red Toy Fire Truck Inertia Vehicle With Opening Doors",
@@ -258,16 +270,6 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 103940525
-        },
-        {
-          "title": "Simulation Alloy Pullback Car - Red",
-          "slug": "simulation-alloy-pullback-car-red",
-          "price_display": "From R 356",
-          "price_raw": 356,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 103595248
         }
       ]
     },
@@ -300,16 +302,6 @@
           "tsin": 103030570
         },
         {
-          "title": "Tower Desktop Panel LCD PC Gamer RGB gaming computer case",
-          "slug": "tower-desktop-panel-lcd-pc-gamer-rgb-gaming-computer-case",
-          "price_display": "From R 2,195",
-          "price_raw": 2195,
-          "rating": 5.0,
-          "reviews": 3,
-          "brand": "No Brand",
-          "tsin": 92040517
-        },
-        {
           "title": "12.5\" Laptop for Basic Beginner | 4GB RAM 64GB Windows 10 | Bubblegum",
           "slug": "12-5-laptop-for-basic-beginner-4gb-ram-64gb-windows-10-bubblegum",
           "price_display": "R 3,299",
@@ -318,6 +310,16 @@
           "reviews": 1,
           "brand": "bubblegum tablets",
           "tsin": 104294259
+        },
+        {
+          "title": "Tower Desktop Panel LCD PC Gamer RGB gaming computer case",
+          "slug": "tower-desktop-panel-lcd-pc-gamer-rgb-gaming-computer-case",
+          "price_display": "From R 2,195",
+          "price_raw": 2195,
+          "rating": 5.0,
+          "reviews": 3,
+          "brand": "No Brand",
+          "tsin": 92040517
         },
         {
           "title": "Xiaomi G27i 2026 27'' Full HD 1080p IPS Gaming Monitor (200Hz AMD Free",
@@ -422,8 +424,8 @@
         {
           "title": "12 Colors Finger Paint Palm Grip Crayons for Babies Toddler Children",
           "slug": "12-colors-finger-paint-palm-grip-crayons-for-babies-toddler-chil",
-          "price_display": "R 283",
-          "price_raw": 402,
+          "price_display": "R 266",
+          "price_raw": 459,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -462,8 +464,8 @@
         {
           "title": "Compatible With PS5 Twin Charging Dock- Multi-Color RGB Lighting",
           "slug": "compatible-with-ps5-twin-charging-dock-multi-color-rgb-lighting",
-          "price_display": "From R 223",
-          "price_raw": 223,
+          "price_display": "From R 221",
+          "price_raw": 221,
           "rating": 4.9,
           "reviews": 46,
           "brand": "No Brand",
@@ -502,8 +504,8 @@
         {
           "title": "Charging Docking Station for PS5 Dual Sense Controllers",
           "slug": "charging-docking-station-for-ps5-dual-sense-controllers",
-          "price_display": "R 446",
-          "price_raw": 687,
+          "price_display": "R 299",
+          "price_raw": 899,
           "rating": 1.0,
           "reviews": 1,
           "brand": "No Brand",
@@ -562,8 +564,8 @@
         {
           "title": "Wired RGB Keyboard 84 Keys Quiet for Office",
           "slug": "wired-rgb-keyboard-84-keys-quiet-for-office",
-          "price_display": "From R 559",
-          "price_raw": 559,
+          "price_display": "From R 556",
+          "price_raw": 556,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -582,8 +584,8 @@
         {
           "title": "Wired USB Keyboard Mouse Combo Silent Quiet Keys For Business Office",
           "slug": "wired-usb-keyboard-mouse-combo-silent-quiet-keys-for-business-of",
-          "price_display": "R 989",
-          "price_raw": 2598,
+          "price_display": "From R 861",
+          "price_raw": 861,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -592,8 +594,8 @@
         {
           "title": "Compact RGB Gaming Keyboard with Quiet Keys for PC",
           "slug": "compact-rgb-gaming-keyboard-with-quiet-keys-for-pc",
-          "price_display": "R 358",
-          "price_raw": 665,
+          "price_display": "R 335",
+          "price_raw": 542,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -602,12 +604,22 @@
         {
           "title": "USB Wired Mini Mechanical Keyboard for Gaming Office",
           "slug": "usb-wired-mini-mechanical-keyboard-for-gaming-office",
-          "price_display": "R 417",
-          "price_raw": 629,
+          "price_display": "From R 417",
+          "price_raw": 417,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 103940000
+        },
+        {
+          "title": "3-Mode Mechanical Feel Keyboard 2.4G/BT/Wired for Gaming - Office",
+          "slug": "3-mode-mechanical-feel-keyboard-2-4g-bt-wired-for-gaming-office",
+          "price_display": "From R 764",
+          "price_raw": 764,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 104805805
         },
         {
           "title": "KR-6300 wired keyboard with colorful lights for office esports games",
@@ -618,16 +630,6 @@
           "reviews": 1,
           "brand": "No Brand",
           "tsin": 98447286
-        },
-        {
-          "title": "One Hand Mech Keyboard with Knob Wired for Gaming Office",
-          "slug": "one-hand-mech-keyboard-with-knob-wired-for-gaming-office",
-          "price_display": "From R 364",
-          "price_raw": 364,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 103940040
         }
       ]
     },
@@ -642,12 +644,12 @@
         {
           "title": "Gaming Chair, Ergonomic Computer Chair Lumbar Support",
           "slug": "gaming-chair-ergonomic-computer-chair-lumbar-support",
-          "price_display": "From R 1,798",
-          "price_raw": 1798,
-          "rating": 4.3,
-          "reviews": 55,
+          "price_display": "From R 1,599",
+          "price_raw": 1599,
+          "rating": 4.2,
+          "reviews": 56,
           "brand": "No Brand",
-          "tsin": 105278401
+          "tsin": 101485786
         },
         {
           "title": "Gaming Chair LED Lights Adjustable Recliner Computer Chair with Footre",
@@ -740,6 +742,16 @@
           "tsin": 106532032
         },
         {
+          "title": "Keyboard Joystick Keycap 4-Way WASD Arcade Stick for Mechanical Keyboa",
+          "slug": "keyboard-joystick-keycap-4-way-wasd-arcade-stick-for-mechanical-",
+          "price_display": "From R 230",
+          "price_raw": 230,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 105990274
+        },
+        {
           "title": "61 Keys Mechanical Keyboard RGB Backlit Mini Wired for Gaming",
           "slug": "61-keys-mechanical-keyboard-rgb-backlit-mini-wired-for-gaming",
           "price_display": "R 492",
@@ -770,6 +782,16 @@
           "tsin": 105312822
         },
         {
+          "title": "4pcs Cat Paw Resin Keycaps Cute Keyboard Keycaps for Mechanical Gaming",
+          "slug": "4pcs-cat-paw-resin-keycaps-cute-keyboard-keycaps-for-mechanical-",
+          "price_display": "From R 207",
+          "price_raw": 207,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 105419244
+        },
+        {
           "title": "PBT Keycaps Mechanical Keyboard Double Color 108 Keys - Ideal for Typi",
           "slug": "pbt-keycaps-mechanical-keyboard-double-color-108-keys-ideal-for-",
           "price_display": "R 283",
@@ -778,26 +800,6 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 105421279
-        },
-        {
-          "title": "4pcs Cat Paw Resin Keycaps Cute Keyboard Keycaps for Mechanical Gaming",
-          "slug": "4pcs-cat-paw-resin-keycaps-cute-keyboard-keycaps-for-mechanical-",
-          "price_display": "R 207",
-          "price_raw": 732,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 105419244
-        },
-        {
-          "title": "Wireless Mechanical Gaming Keyboard RGB Music Sync for Immersive Gamin",
-          "slug": "wireless-mechanical-gaming-keyboard-rgb-music-sync-for-immersive",
-          "price_display": "R 889",
-          "price_raw": 999,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "Blue Carbon",
-          "tsin": 105045505
         },
         {
           "title": "DIY Switch for Custom Mechanical Keyboards",
@@ -830,16 +832,6 @@
           "tsin": 107169053
         },
         {
-          "title": "HDMI 2.1 Cable Compatible with Switch 2 - 1.8M",
-          "slug": "hdmi-2-1-cable-compatible-with-switch-2-1-8m",
-          "price_display": "R 211",
-          "price_raw": 338,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 106819465
-        },
-        {
           "title": "2-Pack HDMI Cables 8K Ultra High Speed HDMI 2.1 Cable With Ethernet 3m",
           "slug": "2-pack-hdmi-cables-8k-ultra-high-speed-hdmi-2-1-cable-with-ether",
           "price_display": "R 229",
@@ -848,6 +840,16 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 106986946
+        },
+        {
+          "title": "HDMI 2.1 Cable Compatible with Switch 2 - 1.8M",
+          "slug": "hdmi-2-1-cable-compatible-with-switch-2-1-8m",
+          "price_display": "R 211",
+          "price_raw": 338,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 106819465
         },
         {
           "title": "8K 60Hz HDMI 2.1 Cable, 48Gbps High Speed Gold Plated HDMI Cord",
@@ -870,6 +872,16 @@
           "tsin": 107063686
         },
         {
+          "title": "L Shape High Speed Braided HDMI Cable 1m for TV, PC, PS5 & Xbox",
+          "slug": "l-shape-high-speed-braided-hdmi-cable-1m-for-tv-pc-ps5-xbox",
+          "price_display": "R 199",
+          "price_raw": 349,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 105941990
+        },
+        {
           "title": "GooBay HDMI Optical Hybrid Cable 2.1 - 8K 60Hz",
           "slug": "goobay-hdmi-optical-hybrid-cable-2-1-8k-60hz",
           "price_display": "From R 1,199",
@@ -878,16 +890,6 @@
           "reviews": 0,
           "brand": "Goobay",
           "tsin": 106699911
-        },
-        {
-          "title": "Switch 2 Portable Dock Cable,4K 60Hz USB C to HDMI Cable,for Switch 2/",
-          "slug": "switch-2-portable-dock-cable-4k-60hz-usb-c-to-hdmi-cable-for-swi",
-          "price_display": "From R 199",
-          "price_raw": 199,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "NUODWELL",
-          "tsin": 106859229
         },
         {
           "title": "Hdmi 2.1 8K Ultra HD Cable 1.5M - High-Speed TV Gaming Display Cord HM",
@@ -904,11 +906,21 @@
     {
       "query": "gaming mouse for small hands",
       "niche": "pc",
-      "quality_score": 100.0,
+      "quality_score": 90.0,
       "result_count": 36,
       "drift_items": [],
       "drift_count": 0,
       "products": [
+        {
+          "title": "Essential Gaming Mouse: 6400 DPI, 5 Prog Buttons, Mech Switches",
+          "slug": "essential-gaming-mouse-6400-dpi-5-prog-buttons-mech-switches",
+          "price_display": "From R 644",
+          "price_raw": 644,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 102241681
+        },
         {
           "title": "Redragon STORM 12400DPI 7-Button RGB Gaming Mouse",
           "slug": "redragon-storm-12400dpi-7-button-rgb-gaming-mouse",
@@ -918,6 +930,16 @@
           "reviews": 323,
           "brand": "Redragon",
           "tsin": 72927116
+        },
+        {
+          "title": "Lightweight esports gaming mouse with three-mode wireless Bluetooth",
+          "slug": "lightweight-esports-gaming-mouse-with-three-mode-wireless-blueto",
+          "price_display": "R 594",
+          "price_raw": 594,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 105076522
         },
         {
           "title": "ATTACK SHARK X11 Ultra Lightweight RGB Gaming Mouse 22000DPI",
@@ -930,6 +952,16 @@
           "tsin": 96945700
         },
         {
+          "title": "Gaming Mouse With Grip Tape Bluetooth 5.2 2.4G Wireless Wired 800-1800",
+          "slug": "gaming-mouse-with-grip-tape-bluetooth-5-2-2-4g-wireless-wired-80",
+          "price_display": "From R 405",
+          "price_raw": 405,
+          "rating": 4.5,
+          "reviews": 4,
+          "brand": "No Brand",
+          "tsin": 96914584
+        },
+        {
           "title": "Razer DeathAdder Essential Gaming Mouse - White Ed.",
           "slug": "razer-deathadder-essential-gaming-mouse-white-ed",
           "price_display": "From R 499",
@@ -938,16 +970,6 @@
           "reviews": 21,
           "brand": "Razer",
           "tsin": 76490696
-        },
-        {
-          "title": "Gaming Mouse With Grip Tape Bluetooth 5.2 2.4G Wireless Wired 800-1800",
-          "slug": "gaming-mouse-with-grip-tape-bluetooth-5-2-2-4g-wireless-wired-80",
-          "price_display": "From R 407",
-          "price_raw": 407,
-          "rating": 4.5,
-          "reviews": 4,
-          "brand": "No Brand",
-          "tsin": 96914583
         },
         {
           "title": "G6 10 Keys RGB 12800DPI Gaming Mouse- Gaming Mice",
@@ -960,55 +982,25 @@
           "tsin": 98097747
         },
         {
-          "title": "Essential Gaming Mouse: 6400 DPI, 5 Prog Buttons, Mech Switches",
-          "slug": "essential-gaming-mouse-6400-dpi-5-prog-buttons-mech-switches",
-          "price_display": "From R 420",
-          "price_raw": 420,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 102241682
-        },
-        {
           "title": "Sharkoon 8200 DPI Laser Gaming Mouse for Right-Handed Users - 2 Pack",
           "slug": "sharkoon-8200-dpi-laser-gaming-mouse-for-right-handed-users-2-pa",
-          "price_display": "From R 1,181",
+          "price_display": "R 1,181",
           "price_raw": 1181,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 104595914
-        },
-        {
-          "title": "Msi Clutch Gm31 Lightweight Mouse",
-          "slug": "msi-clutch-gm31-lightweight-mouse",
-          "price_display": "R 599",
-          "price_raw": 949,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "MSI Global",
-          "tsin": 96633440
         }
       ]
     },
     {
       "query": "twitch streaming setup microphone",
       "niche": "streaming",
-      "quality_score": 80.0,
+      "quality_score": 79.0,
       "result_count": 36,
       "drift_items": [],
       "drift_count": 0,
       "products": [
-        {
-          "title": "Dynamic Microphone for Gaming Streaming",
-          "slug": "dynamic-microphone-for-gaming-streaming",
-          "price_display": "R 999",
-          "price_raw": 2299,
-          "rating": 1.0,
-          "reviews": 1,
-          "brand": "Stnqtsrv",
-          "tsin": 104824708
-        },
         {
           "title": "Gaming PC USB Microphone, Podcast Condenser Mic RGB Computer Mic",
           "slug": "gaming-pc-usb-microphone-podcast-condenser-mic-rgb-computer-mic",
@@ -1018,6 +1010,16 @@
           "reviews": 0,
           "brand": "Haiaveng",
           "tsin": 102537140
+        },
+        {
+          "title": "Dynamic Microphone for Gaming Streaming",
+          "slug": "dynamic-microphone-for-gaming-streaming",
+          "price_display": "R 999",
+          "price_raw": 2299,
+          "rating": 1.0,
+          "reviews": 1,
+          "brand": "Stnqtsrv",
+          "tsin": 104824708
         },
         {
           "title": "RGB Gaming Microphone USB Condenser Mic with Pop Filter",
@@ -1032,22 +1034,22 @@
         {
           "title": "Gaming USB Microphone With Rgb Light Desktop Wired Condenser",
           "slug": "gaming-usb-microphone-with-rgb-light-desktop-wired-condenser",
-          "price_display": "From R 431",
-          "price_raw": 431,
+          "price_display": "From R 394",
+          "price_raw": 394,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 105348064
         },
         {
-          "title": "RGB-lit Gaming USB Condenser Microphone Kit, One-Button Mute - USB-C/U",
-          "slug": "rgb-lit-gaming-usb-condenser-microphone-kit-one-button-mute-usb-",
-          "price_display": "R 550",
-          "price_raw": 999,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "HaigesenHouse",
-          "tsin": 104509705
+          "title": "Elgato Wave DX Dynamic Vocal Studio Microphone - Cardioid XLR Gaming M",
+          "slug": "elgato-wave-dx-dynamic-vocal-studio-microphone-cardioid-xlr-gami",
+          "price_display": "From R 2,157",
+          "price_raw": 2157,
+          "rating": 5.0,
+          "reviews": 1,
+          "brand": "Corsair",
+          "tsin": 93247754
         },
         {
           "title": "Gaming USB Microphone for PC Podcast Microphone Kit for Streaming",
@@ -1060,24 +1062,24 @@
           "tsin": 102621173
         },
         {
-          "title": "USB Microphone Kit With Touch Mute Noise Reduction For Streaming Gamin",
-          "slug": "usb-microphone-kit-with-touch-mute-noise-reduction-for-streaming",
-          "price_display": "From R 661",
-          "price_raw": 661,
+          "title": "RGB-lit Gaming USB Condenser Microphone Kit, One-Button Mute - USB-C/U",
+          "slug": "rgb-lit-gaming-usb-condenser-microphone-kit-one-button-mute-usb-",
+          "price_display": "R 550",
+          "price_raw": 999,
           "rating": 0.0,
           "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 107145124
+          "brand": "HaigesenHouse",
+          "tsin": 104509705
         },
         {
-          "title": "Elgato Wave DX Dynamic Vocal Studio Microphone - Cardioid XLR Gaming M",
-          "slug": "elgato-wave-dx-dynamic-vocal-studio-microphone-cardioid-xlr-gami",
-          "price_display": "From R 2,157",
-          "price_raw": 2157,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "Corsair",
-          "tsin": 93247754
+          "title": "QYNIAL USB RGB Condenser Microphone with Stand for PC Gaming Stream Po",
+          "slug": "qynial-usb-rgb-condenser-microphone-with-stand-for-pc-gaming-str",
+          "price_display": "R 689",
+          "price_raw": 1599,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "QYNIAL",
+          "tsin": 104703140
         }
       ]
     },
@@ -1120,16 +1122,6 @@
           "tsin": 94086409
         },
         {
-          "title": "Patriot EP Series 512GB MicroSD Express Card",
-          "slug": "patriot-ep-series-512gb-microsd-express-card",
-          "price_display": "R 3,299",
-          "price_raw": 4899,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "Patriot",
-          "tsin": 100362840
-        },
-        {
           "title": "Officially Licensed SanDisk microSDXC card",
           "slug": "officially-licensed-sandisk-microsdxc-card",
           "price_display": "R 1,505",
@@ -1138,6 +1130,16 @@
           "reviews": 3,
           "brand": "SanDisk",
           "tsin": 99402377
+        },
+        {
+          "title": "Patriot EP Series 512GB MicroSD Express Card",
+          "slug": "patriot-ep-series-512gb-microsd-express-card",
+          "price_display": "R 3,299",
+          "price_raw": 4899,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "Patriot",
+          "tsin": 100362840
         },
         {
           "title": "SanDisk microSDXC Card for Nintendo Switch 256GB Mario Starman",
@@ -1238,15 +1240,15 @@
           "price_display": "R 999",
           "price_raw": 999,
           "rating": 4.6,
-          "reviews": 327,
+          "reviews": 328,
           "brand": "JBL",
           "tsin": 97570641
         },
         {
           "title": "AK6 Pro Wired Earphone with Mic compatible with phone",
           "slug": "ak6-pro-wired-earphone-with-mic-compatible-with-phone",
-          "price_display": "From R 541",
-          "price_raw": 541,
+          "price_display": "From R 539",
+          "price_raw": 539,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1285,8 +1287,8 @@
         {
           "title": "Steering Wheel Attachment for PS5 Controller For Racing Games - Black",
           "slug": "steering-wheel-attachment-for-ps5-controller-for-racing-games-bl",
-          "price_display": "From R 311",
-          "price_raw": 311,
+          "price_display": "From R 303",
+          "price_raw": 303,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1295,8 +1297,8 @@
         {
           "title": "Steering Wheel Attachment for PS5 Controller For Racing Games - White",
           "slug": "steering-wheel-attachment-for-ps5-controller-for-racing-games-wh",
-          "price_display": "From R 365",
-          "price_raw": 365,
+          "price_display": "From R 449",
+          "price_raw": 449,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1315,12 +1317,22 @@
         {
           "title": "Racing Steering Wheel Gamepad HHC-P5001 for PS5",
           "slug": "racing-steering-wheel-gamepad-hhc-p5001-for-ps5",
-          "price_display": "R 349",
-          "price_raw": 649,
+          "price_display": "From R 348",
+          "price_raw": 348,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 94768807
+        },
+        {
+          "title": "PXN USB Converter for PS4 & PS5 Racing Wheels and Joysticks",
+          "slug": "pxn-usb-converter-for-ps4-ps5-racing-wheels-and-joysticks",
+          "price_display": "R 775",
+          "price_raw": 984,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "PXN",
+          "tsin": 103204141
         },
         {
           "title": "Thrustmaster T128P Racing Wheel for PS5, PS4 & PC",
@@ -1331,16 +1343,6 @@
           "reviews": 8,
           "brand": "Thrustmaster",
           "tsin": 92099743
-        },
-        {
-          "title": "PXN USB Converter for PS4 & PS5 Racing Wheels and Joysticks",
-          "slug": "pxn-usb-converter-for-ps4-ps5-racing-wheels-and-joysticks",
-          "price_display": "R 772",
-          "price_raw": 980,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "PXN",
-          "tsin": 103204141
         },
         {
           "title": "Logitech G923 Racing Wheel and Pedals Designed for PC and XBOX.",
@@ -1368,8 +1370,8 @@
         {
           "title": "Fine Motor Skills Lock Key Toy Compatible with Car",
           "slug": "fine-motor-skills-lock-key-toy-compatible-with-car",
-          "price_display": "R 399",
-          "price_raw": 599,
+          "price_display": "From R 399",
+          "price_raw": 399,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1478,6 +1480,16 @@
           "tsin": 102649788
         },
         {
+          "title": "AMD Ryzen 5 5500 HOME PRO GAMER v2.1 Windows 10 Desktop PC",
+          "slug": "amd-ryzen-5-5500-home-pro-gamer-v2-1-windows-10-desktop-pc",
+          "price_display": "R 18,999",
+          "price_raw": 18999,
+          "rating": 5.0,
+          "reviews": 1,
+          "brand": "No Brand",
+          "tsin": 96758176
+        },
+        {
           "title": "Antec Gamer - AMD Ryzen 5 5500 / GTX 1660 Gaming PC",
           "slug": "antec-gamer-amd-ryzen-5-5500-gtx-1660-gaming-pc",
           "price_display": "R 14,899",
@@ -1496,16 +1508,6 @@
           "reviews": 1,
           "brand": "FSP",
           "tsin": 97311224
-        },
-        {
-          "title": "AMD Ryzen 5 5500 HOME PRO GAMER v2.1 Windows 10 Desktop PC",
-          "slug": "amd-ryzen-5-5500-home-pro-gamer-v2-1-windows-10-desktop-pc",
-          "price_display": "R 18,999",
-          "price_raw": 18999,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "No Brand",
-          "tsin": 96758176
         },
         {
           "title": "Ryzen 5 5600X - GTX 1660S 6GB Super Gaming PC",
@@ -1555,12 +1557,12 @@
       "quality_score": 54.8,
       "drift_count": 2,
       "potential": "MEDIUM",
-      "price_range": "R 399 - R 169"
+      "price_range": "From R 399 - R 169"
     }
   ],
   "summary": {
     "total_queries": 17,
-    "avg_quality": 79.0,
+    "avg_quality": 77.6,
     "high_opportunity_count": 0
   }
 }
