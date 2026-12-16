@@ -1,16 +1,26 @@
 {
-  "scraped_at": "2026-12-15T00:36:37.373407Z",
+  "scraped_at": "2026-12-16T01:55:10.712054Z",
   "queries": [
     {
       "query": "boys toys for 3 year old",
       "niche": "toys",
-      "quality_score": 55.4,
+      "quality_score": 54.4,
       "result_count": 36,
       "drift_items": [
         "Kids Non-Slip Grip Socks 6 Pairs for Boys and Girl"
       ],
       "drift_count": 1,
       "products": [
+        {
+          "title": "34PK Kid Cooking Toy Set Play Indoor Food Educational Children's Day G",
+          "slug": "34pk-kid-cooking-toy-set-play-indoor-food-educational-children-s",
+          "price_display": "R 139",
+          "price_raw": 199,
+          "rating": 3.3,
+          "reviews": 9,
+          "brand": "No Brand",
+          "tsin": 94860610
+        },
         {
           "title": "Toy Cars for Boys 48 Pack Pull Back Metal Mini Cars & Storage Box Ages",
           "slug": "toy-cars-for-boys-48-pack-pull-back-metal-mini-cars-storage-box-",
@@ -34,8 +44,8 @@
         {
           "title": "Inertia Fly Car Toy Compatible with Kids Boys Gifts",
           "slug": "inertia-fly-car-toy-compatible-with-kids-boys-gifts",
-          "price_display": "R 191",
-          "price_raw": 287,
+          "price_display": "From R 188",
+          "price_raw": 188,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -60,16 +70,6 @@
           "reviews": 0,
           "brand": "TEETO TOYS",
           "tsin": 104687319
-        },
-        {
-          "title": "Kids Transformers Toys for Boys Construction Vehicles with Drill - 5 i",
-          "slug": "kids-transformers-toys-for-boys-construction-vehicles-with-drill",
-          "price_display": "From R 205",
-          "price_raw": 205,
-          "rating": 4.4,
-          "reviews": 160,
-          "brand": "Stanley & Dawn",
-          "tsin": 77540189
         },
         {
           "title": "Toy Truck Carrier with Motorbikes - Car Toys for Boys",
@@ -102,16 +102,6 @@
       "drift_count": 0,
       "products": [
         {
-          "title": "C6-100 Gaming Headset For PS4,Xbox,Switch,Andrioid,PC - Neon Blue & Re",
-          "slug": "c6-100-gaming-headset-for-ps4-xbox-switch-andrioid-pc-neon-blue-",
-          "price_display": "R 295",
-          "price_raw": 799,
-          "rating": 4.3,
-          "reviews": 14,
-          "brand": "No Brand",
-          "tsin": 94606057
-        },
-        {
           "title": "Rayswitch Headphones with Mic/Stereo Gaming Headset for PS4 PC Xbox On",
           "slug": "rayswitch-headphones-with-mic-stereo-gaming-headset-for-ps4-pc-x",
           "price_display": "R 209",
@@ -122,24 +112,34 @@
           "tsin": 95263594
         },
         {
-          "title": "Kids Wireless Cat Ear LED Headphones",
-          "slug": "kids-wireless-cat-ear-led-headphones",
-          "price_display": "From R 157",
-          "price_raw": 157,
+          "title": "C6-100 Gaming Headset For PS4,Xbox,Switch,Andrioid,PC - Neon Blue & Re",
+          "slug": "c6-100-gaming-headset-for-ps4-xbox-switch-andrioid-pc-neon-blue-",
+          "price_display": "R 295",
+          "price_raw": 799,
           "rating": 4.3,
-          "reviews": 769,
+          "reviews": 14,
           "brand": "No Brand",
-          "tsin": 90331165
+          "tsin": 94606057
         },
         {
           "title": "Amplify Kids Adventure Auxiliary Headphones",
           "slug": "amplify-kids-adventure-auxiliary-headphones",
           "price_display": "R 119",
-          "price_raw": 119,
+          "price_raw": 149,
           "rating": 4.7,
-          "reviews": 9,
+          "reviews": 10,
           "brand": "No Brand",
           "tsin": 99805380
+        },
+        {
+          "title": "Kids Wireless Cat Ear LED Headphones",
+          "slug": "kids-wireless-cat-ear-led-headphones",
+          "price_display": "From R 157",
+          "price_raw": 157,
+          "rating": 4.3,
+          "reviews": 770,
+          "brand": "No Brand",
+          "tsin": 90331165
         },
         {
           "title": "JBL Quantum 100N Wired Nintendo Gaming Over-Ear Headset",
@@ -147,7 +147,7 @@
           "price_display": "R 599",
           "price_raw": 899,
           "rating": 4.6,
-          "reviews": 22,
+          "reviews": 23,
           "brand": "JBL",
           "tsin": 97525778
         },
@@ -174,8 +174,8 @@
         {
           "title": "RGB Gaming Headset Microphone, USB Wired Headphones for PC & Gaming Co",
           "slug": "rgb-gaming-headset-microphone-usb-wired-headphones-for-pc-gaming",
-          "price_display": "From R 1,119",
-          "price_raw": 1119,
+          "price_display": "R 1,111",
+          "price_raw": 2004,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -232,16 +232,6 @@
           "tsin": 103279499
         },
         {
-          "title": "Super Transforming Car Robot Toy",
-          "slug": "super-transforming-car-robot-toy",
-          "price_display": "From R 552",
-          "price_raw": 552,
-          "rating": 4.0,
-          "reviews": 1,
-          "brand": "No Brand",
-          "tsin": 100589593
-        },
-        {
           "title": "Transforming RC Car Robot Toy - One-Click Deformation, 360 Spin, LED, ",
           "slug": "transforming-rc-car-robot-toy-one-click-deformation-360-spin-led",
           "price_display": "R 328",
@@ -250,6 +240,16 @@
           "reviews": 1,
           "brand": "No Brand",
           "tsin": 106857358
+        },
+        {
+          "title": "Super Transforming Car Robot Toy",
+          "slug": "super-transforming-car-robot-toy",
+          "price_display": "From R 552",
+          "price_raw": 552,
+          "rating": 4.0,
+          "reviews": 1,
+          "brand": "No Brand",
+          "tsin": 100589593
         },
         {
           "title": "Maisto Toys- Red Lamborghini x1",
@@ -276,21 +276,11 @@
     {
       "query": "laptop for gaming",
       "niche": "pc",
-      "quality_score": 71.0,
+      "quality_score": 82.0,
       "result_count": 36,
       "drift_items": [],
       "drift_count": 0,
       "products": [
-        {
-          "title": "Lenovo V15 G6 Notebook | Celeron | 8/256 | All I Need Bundle | SBR Dea",
-          "slug": "lenovo-v15-g6-notebook-celeron-8-256-all-i-need-bundle-sbr-deal",
-          "price_display": "R 7,699",
-          "price_raw": 7699,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "Lenovo",
-          "tsin": 104116010
-        },
         {
           "title": "ASUS TUF Gaming A15 Ryzen 7 8GB RAM 512GB SSD RTX3050 FHD 15.6\" Notebo",
           "slug": "asus-tuf-gaming-a15-ryzen-7-8gb-ram-512gb-ssd-rtx3050-fhd-15-6-n",
@@ -332,19 +322,9 @@
           "tsin": 102419269
         },
         {
-          "title": "Lenovo LOQ AMD Ryzen 7 16GB 512GB RTX 3050 15.6\" 144Hz FHD Gaming Lapt",
-          "slug": "lenovo-loq-amd-ryzen-7-16gb-512gb-rtx-3050-15-6-144hz-fhd-gaming",
-          "price_display": "R 15,999",
-          "price_raw": 15999,
-          "rating": 3.7,
-          "reviews": 3,
-          "brand": "Lenovo",
-          "tsin": 101612077
-        },
-        {
           "title": "MSI Cyborg 15 AI Ultra 7 16GB 512GB 4050 144Hz 15.6\" FHD Gaming Laptop",
           "slug": "msi-cyborg-15-ai-ultra-7-16gb-512gb-4050-144hz-15-6-fhd-gaming-l",
-          "price_display": "R 18,999",
+          "price_display": "R 19,499",
           "price_raw": 23999,
           "rating": 5.0,
           "reviews": 2,
@@ -360,6 +340,26 @@
           "reviews": 19,
           "brand": "Lenovo",
           "tsin": 101486827
+        },
+        {
+          "title": "ASUS TUF Gaming A15 Ryzen 7 RTX3050 8GB RAM 512GB SSD 15.6\" IPS Notebo",
+          "slug": "asus-tuf-gaming-a15-ryzen-7-rtx3050-8gb-ram-512gb-ssd-15-6-ips-n",
+          "price_display": "R 17,499",
+          "price_raw": 18999,
+          "rating": 5.0,
+          "reviews": 2,
+          "brand": "ASUS",
+          "tsin": 103991791
+        },
+        {
+          "title": "12.5\" Laptop for Basic Beginner | 4GB RAM 64GB Windows 10 | Bubblegum",
+          "slug": "12-5-laptop-for-basic-beginner-4gb-ram-64gb-windows-10-bubblegum",
+          "price_display": "R 3,299",
+          "price_raw": 3999,
+          "rating": 1.0,
+          "reviews": 1,
+          "brand": "bubblegum tablets",
+          "tsin": 104294259
         }
       ]
     },
@@ -404,7 +404,7 @@
         {
           "title": "8-Pieces Large Non-Toxic Wax Coloring Crayons for Kids Art",
           "slug": "8-pieces-large-non-toxic-wax-coloring-crayons-for-kids-art",
-          "price_display": "R 89",
+          "price_display": "R 80",
           "price_raw": 119,
           "rating": 0.0,
           "reviews": 0,
@@ -414,8 +414,8 @@
         {
           "title": "Jar Mel\u00f3 - Wax Crayons - Washable Non-Toxic - 48 Colours",
           "slug": "jar-mel-wax-crayons-washable-non-toxic-48-colours",
-          "price_display": "R 169",
-          "price_raw": 229,
+          "price_display": "R 218",
+          "price_raw": 291,
           "rating": 4.9,
           "reviews": 28,
           "brand": "Jar Mel\u00f3",
@@ -424,8 +424,8 @@
         {
           "title": "12 Colors Finger Paint Palm Grip Crayons for Babies Toddler Children",
           "slug": "12-colors-finger-paint-palm-grip-crayons-for-babies-toddler-chil",
-          "price_display": "R 266",
-          "price_raw": 459,
+          "price_display": "R 265",
+          "price_raw": 1014,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -456,7 +456,7 @@
     {
       "query": "ps5 controller charging dock",
       "niche": "accessories",
-      "quality_score": 100.0,
+      "quality_score": 95.0,
       "result_count": 36,
       "drift_items": [],
       "drift_count": 0,
@@ -464,7 +464,7 @@
         {
           "title": "Compatible With PS5 Twin Charging Dock- Multi-Color RGB Lighting",
           "slug": "compatible-with-ps5-twin-charging-dock-multi-color-rgb-lighting",
-          "price_display": "R 249",
+          "price_display": "R 224",
           "price_raw": 599,
           "rating": 4.9,
           "reviews": 48,
@@ -482,16 +482,6 @@
           "tsin": 105348213
         },
         {
-          "title": "Charging Docking Station For PS5 Controller Dual Sense SA",
-          "slug": "charging-docking-station-for-ps5-controller-dual-sense-sa",
-          "price_display": "R 439",
-          "price_raw": 646,
-          "rating": 3.0,
-          "reviews": 2,
-          "brand": "No Brand",
-          "tsin": 99692046
-        },
-        {
           "title": "Dual Controller Wireless Charging Dock for PS5",
           "slug": "dual-controller-wireless-charging-dock-for-ps5",
           "price_display": "R 218",
@@ -504,7 +494,7 @@
         {
           "title": "Charging Docking Station for PS5 Dual Sense Controllers",
           "slug": "charging-docking-station-for-ps5-dual-sense-controllers",
-          "price_display": "R 442",
+          "price_display": "R 440",
           "price_raw": 687,
           "rating": 1.0,
           "reviews": 1,
@@ -540,6 +530,16 @@
           "reviews": 14,
           "brand": "No Brand",
           "tsin": 94647847
+        },
+        {
+          "title": "PS5 Controller Charging Station Dock with Blue LED ON/Off Automaticall",
+          "slug": "ps5-controller-charging-station-dock-with-blue-led-on-off-automa",
+          "price_display": "R 372",
+          "price_raw": 744,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "AeroChip",
+          "tsin": 105354005
         }
       ]
     },
@@ -551,6 +551,16 @@
       "drift_items": [],
       "drift_count": 0,
       "products": [
+        {
+          "title": "Wired Gaming Keyboard - for Office and Home | ZORNWEE ZE-940",
+          "slug": "wired-gaming-keyboard-for-office-and-home-zornwee-ze-940",
+          "price_display": "From R 179",
+          "price_raw": 179,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "ZORNWEE",
+          "tsin": 106618106
+        },
         {
           "title": "Wired RGB Keyboard 84 Keys Quiet for Office",
           "slug": "wired-rgb-keyboard-84-keys-quiet-for-office",
@@ -590,16 +600,6 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 104576869
-        },
-        {
-          "title": "USB Wired Mini Mechanical Keyboard for Gaming Office",
-          "slug": "usb-wired-mini-mechanical-keyboard-for-gaming-office",
-          "price_display": "R 538",
-          "price_raw": 899,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 103940000
         },
         {
           "title": "104 keys Keyboard & Mouse Sets, Wired RGB Backlit for PC Gaming and Of",
@@ -655,11 +655,31 @@
           "title": "Gaming Chair LED Lights Adjustable Recliner Computer Chair with Footre",
           "slug": "gaming-chair-led-lights-adjustable-recliner-computer-chair-with-",
           "price_display": "R 1,899",
-          "price_raw": 1899,
+          "price_raw": 3699,
           "rating": 4.6,
           "reviews": 32,
           "brand": "RSQQAV",
-          "tsin": 99693831
+          "tsin": 99693832
+        },
+        {
+          "title": "Gaming Chair Cover Computer Chair Cover Swivel Armchair Cover Protecto",
+          "slug": "gaming-chair-cover-computer-chair-cover-swivel-armchair-cover-pr",
+          "price_display": "From R 397",
+          "price_raw": 397,
+          "rating": 5.0,
+          "reviews": 4,
+          "brand": "No Brand",
+          "tsin": 99965441
+        },
+        {
+          "title": "Inflatable Gaming Chair For Kids & Teens With Cup Holders And Side Poc",
+          "slug": "inflatable-gaming-chair-for-kids-teens-with-cup-holders-and-side",
+          "price_display": "R 899",
+          "price_raw": 1999,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 104024135
         },
         {
           "title": "Deli Ergonomic Gaming Chair with Retractable Footrest",
@@ -692,16 +712,6 @@
           "tsin": 91145314
         },
         {
-          "title": "VX Gaming Electra Series Rocking Gaming Chair Ergonomic Design",
-          "slug": "vx-gaming-electra-series-rocking-gaming-chair-ergonomic-design",
-          "price_display": "R 1,199",
-          "price_raw": 1999,
-          "rating": 4.9,
-          "reviews": 7,
-          "brand": "VX Gaming",
-          "tsin": 93608928
-        },
-        {
           "title": "ORANGE code Xtreme gaming chair with foot rest",
           "slug": "orange-code-xtreme-gaming-chair-with-foot-rest",
           "price_display": "R 2,658",
@@ -710,16 +720,6 @@
           "reviews": 6,
           "brand": "No Brand",
           "tsin": 95599205
-        },
-        {
-          "title": "Gaming Chair - Deli",
-          "slug": "gaming-chair-deli",
-          "price_display": "R 6,803",
-          "price_raw": 6803,
-          "rating": 3.9,
-          "reviews": 77,
-          "brand": "DELI",
-          "tsin": 95179906
         }
       ]
     },
@@ -754,8 +754,8 @@
         {
           "title": "61 Keys Mechanical Keyboard RGB Backlit Mini Wired for Gaming",
           "slug": "61-keys-mechanical-keyboard-rgb-backlit-mini-wired-for-gaming",
-          "price_display": "R 492",
-          "price_raw": 656,
+          "price_display": "R 491",
+          "price_raw": 737,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -834,7 +834,7 @@
         {
           "title": "PEACHZ USB Type-C to HDMI 2.1 8K 60Hz 4K 240Hz High Speed Cable 2M",
           "slug": "peachz-usb-type-c-to-hdmi-2-1-8k-60hz-4k-240hz-high-speed-cable-",
-          "price_display": "R 449",
+          "price_display": "R 427",
           "price_raw": 649,
           "rating": 4.7,
           "reviews": 62,
@@ -844,7 +844,7 @@
         {
           "title": "PEACHZ Mini HDMI to HDMI Cable 1.8M 4K 60Hz High-Speed Nylon Braided",
           "slug": "peachz-mini-hdmi-to-hdmi-cable-1-8m-4k-60hz-high-speed-nylon-bra",
-          "price_display": "R 249",
+          "price_display": "R 237",
           "price_raw": 299,
           "rating": 4.8,
           "reviews": 11,
@@ -854,8 +854,8 @@
         {
           "title": "HDMI 2.1v 8K Ultra HD High Speed Premium HDMI Cable 48Gbps Gold Plated",
           "slug": "hdmi-2-1v-8k-ultra-hd-high-speed-premium-hdmi-cable-48gbps-gold-",
-          "price_display": "From R 124",
-          "price_raw": 124,
+          "price_display": "From R 119",
+          "price_raw": 119,
           "rating": 4.7,
           "reviews": 7,
           "brand": "No Brand",
@@ -914,8 +914,8 @@
         {
           "title": "Essential Gaming Mouse: 6400 DPI, 5 Prog Buttons, Mech Switches",
           "slug": "essential-gaming-mouse-6400-dpi-5-prog-buttons-mech-switches",
-          "price_display": "From R 382",
-          "price_raw": 382,
+          "price_display": "From R 381",
+          "price_raw": 381,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -942,20 +942,10 @@
           "tsin": 72927116
         },
         {
-          "title": "ATTACK SHARK X11 Ultra Lightweight RGB Gaming Mouse 22000DPI",
-          "slug": "attack-shark-x11-ultra-lightweight-rgb-gaming-mouse-22000dpi",
-          "price_display": "R 499",
-          "price_raw": 999,
-          "rating": 4.7,
-          "reviews": 239,
-          "brand": "ATTACK SHARK",
-          "tsin": 96945700
-        },
-        {
           "title": "Razer DeathAdder Essential Gaming Mouse - White Ed.",
           "slug": "razer-deathadder-essential-gaming-mouse-white-ed",
-          "price_display": "From R 499",
-          "price_raw": 499,
+          "price_display": "R 899",
+          "price_raw": 899,
           "rating": 4.6,
           "reviews": 21,
           "brand": "Razer",
@@ -964,8 +954,8 @@
         {
           "title": "Gaming Mouse With Grip Tape Bluetooth 5.2 2.4G Wireless Wired 800-1800",
           "slug": "gaming-mouse-with-grip-tape-bluetooth-5-2-2-4g-wireless-wired-80",
-          "price_display": "From R 366",
-          "price_raw": 366,
+          "price_display": "From R 365",
+          "price_raw": 365,
           "rating": 4.5,
           "reviews": 4,
           "brand": "No Brand",
@@ -974,8 +964,8 @@
         {
           "title": "G6 10 Keys RGB 12800DPI Gaming Mouse- Gaming Mice",
           "slug": "g6-10-keys-rgb-12800dpi-gaming-mouse-gaming-mice",
-          "price_display": "R 292",
-          "price_raw": 899,
+          "price_display": "From R 291",
+          "price_raw": 291,
           "rating": 4.0,
           "reviews": 4,
           "brand": "No Brand",
@@ -990,6 +980,16 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 104595914
+        },
+        {
+          "title": "Cute Frog Ergonomic Mini USB Wired Mouse 1600 DPI for Kids",
+          "slug": "cute-frog-ergonomic-mini-usb-wired-mouse-1600-dpi-for-kids",
+          "price_display": "From R 195",
+          "price_raw": 195,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 103192455
         }
       ]
     },
@@ -1024,8 +1024,8 @@
         {
           "title": "RGB Gaming Microphone USB Condenser Mic with Pop Filter",
           "slug": "rgb-gaming-microphone-usb-condenser-mic-with-pop-filter",
-          "price_display": "R 866",
-          "price_raw": 975,
+          "price_display": "R 871",
+          "price_raw": 1287,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1052,16 +1052,6 @@
           "tsin": 93247754
         },
         {
-          "title": "Gaming USB Microphone for PC Podcast Microphone Kit for Streaming",
-          "slug": "gaming-usb-microphone-for-pc-podcast-microphone-kit-for-streamin",
-          "price_display": "From R 603",
-          "price_raw": 603,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 102621173
-        },
-        {
           "title": "RGB-lit Gaming USB Condenser Microphone Kit, One-Button Mute - USB-C/U",
           "slug": "rgb-lit-gaming-usb-condenser-microphone-kit-one-button-mute-usb-",
           "price_display": "R 550",
@@ -1072,14 +1062,24 @@
           "tsin": 104509705
         },
         {
-          "title": "QYNIAL USB RGB Condenser Microphone with Stand for PC Gaming Stream Po",
-          "slug": "qynial-usb-rgb-condenser-microphone-with-stand-for-pc-gaming-str",
-          "price_display": "R 689",
-          "price_raw": 1599,
+          "title": "Gaming USB Microphone for PC Podcast Microphone Kit for Streaming",
+          "slug": "gaming-usb-microphone-for-pc-podcast-microphone-kit-for-streamin",
+          "price_display": "From R 603",
+          "price_raw": 603,
           "rating": 0.0,
           "reviews": 0,
-          "brand": "QYNIAL",
-          "tsin": 104703140
+          "brand": "No Brand",
+          "tsin": 102621173
+        },
+        {
+          "title": "USB Microphone Kit With Touch Mute Noise Reduction For Streaming Gamin",
+          "slug": "usb-microphone-kit-with-touch-mute-noise-reduction-for-streaming",
+          "price_display": "R 628",
+          "price_raw": 1248,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 107145124
         }
       ]
     },
@@ -1135,7 +1135,7 @@
           "title": "Patriot EP Series 512GB MicroSD Express Card",
           "slug": "patriot-ep-series-512gb-microsd-express-card",
           "price_display": "R 3,299",
-          "price_raw": 3299,
+          "price_raw": 4899,
           "rating": 0.0,
           "reviews": 0,
           "brand": "Patriot",
@@ -1152,16 +1152,6 @@
           "tsin": 76540713
         },
         {
-          "title": "Patriot EP Series 256GB MicroSD Express Card",
-          "slug": "patriot-ep-series-256gb-microsd-express-card",
-          "price_display": "R 1,499",
-          "price_raw": 2169,
-          "rating": 5.0,
-          "reviews": 2,
-          "brand": "Patriot",
-          "tsin": 100362839
-        },
-        {
           "title": "SanDisk microSDXC Card for Nintendo Switch 1TB Zelda Hylian Crest",
           "slug": "sandisk-microsdxc-card-for-nintendo-switch-1tb-zelda-hylian-cres",
           "price_display": "R 6,940",
@@ -1170,6 +1160,16 @@
           "reviews": 0,
           "brand": "SanDisk",
           "tsin": 102517024
+        },
+        {
+          "title": "Patriot EP Series 256GB MicroSD Express Card",
+          "slug": "patriot-ep-series-256gb-microsd-express-card",
+          "price_display": "R 1,499",
+          "price_raw": 2169,
+          "rating": 5.0,
+          "reviews": 2,
+          "brand": "Patriot",
+          "tsin": 100362839
         }
       ]
     },
@@ -1237,18 +1237,18 @@
         {
           "title": "JBL Wave Beam 2 Active Noise Cancelling True Wireless Earbuds With Mic",
           "slug": "jbl-wave-beam-2-active-noise-cancelling-true-wireless-earbuds-wi",
-          "price_display": "From R 859",
-          "price_raw": 859,
+          "price_display": "R 999",
+          "price_raw": 999,
           "rating": 4.6,
-          "reviews": 331,
+          "reviews": 334,
           "brand": "JBL",
-          "tsin": 97573519
+          "tsin": 97570641
         },
         {
           "title": "AK6 Pro Wired Earphone with Mic compatible with phone",
           "slug": "ak6-pro-wired-earphone-with-mic-compatible-with-phone",
-          "price_display": "From R 262",
-          "price_raw": 262,
+          "price_display": "From R 261",
+          "price_raw": 261,
           "rating": 0.0,
           "reviews": 0,
           "brand": "No Brand",
@@ -1380,8 +1380,8 @@
         {
           "title": "WiIdHaven Fine Motor Skills Lock Key Toy Compatible with Car",
           "slug": "wiidhaven-fine-motor-skills-lock-key-toy-compatible-with-car",
-          "price_display": "R 648",
-          "price_raw": 745,
+          "price_display": "From R 647",
+          "price_raw": 647,
           "rating": 0.0,
           "reviews": 0,
           "brand": "WiIdHaven",
@@ -1396,6 +1396,16 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 105937551
+        },
+        {
+          "title": "Kids Rainbow Color Sorting & Counting Toy with Fine Motor Skill Tongs",
+          "slug": "kids-rainbow-color-sorting-counting-toy-with-fine-motor-skill-to",
+          "price_display": "R 199",
+          "price_raw": 229,
+          "rating": 5.0,
+          "reviews": 1,
+          "brand": "No Brand",
+          "tsin": 104713048
         },
         {
           "title": "Montessori Fishing Toy Set With Velcro Fish for Fine Motor Skills 22 P",
@@ -1436,29 +1446,39 @@
           "reviews": 0,
           "brand": "No Brand",
           "tsin": 75393535
-        },
-        {
-          "title": "Cut & Paste-Cutting Practice For Preschoolers: Color and Cut Pages for",
-          "slug": "cut-paste-cutting-practice-for-preschoolers-color-and-cut-pages-",
-          "price_display": "R 169",
-          "price_raw": 254,
-          "rating": 0.0,
-          "reviews": 0,
-          "brand": "No Brand",
-          "tsin": 75126039
         }
       ]
     },
     {
       "query": "beginner gaming pc setup under 10000",
       "niche": "pc",
-      "quality_score": 71.4,
-      "result_count": 15,
+      "quality_score": 43.4,
+      "result_count": 24,
       "drift_items": [
         "5-in-1 RGB Gaming Keyboard, Headphones, Speakers, "
       ],
       "drift_count": 1,
       "products": [
+        {
+          "title": "Lenovo Slim 5 16AHP10 R5 96GB 1TB with Redragon Ares 2.0 Gaming Headse",
+          "slug": "lenovo-slim-5-16ahp10-r5-96gb-1tb-with-redragon-ares-2-0-gaming-",
+          "price_display": "R 56,829",
+          "price_raw": 66089,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 107455061
+        },
+        {
+          "title": "Hp 255R G10 Ryzen 3 8Gb 1Tb With Redragon Ares 2.0 Gaming Headset",
+          "slug": "hp-255r-g10-ryzen-3-8gb-1tb-with-redragon-ares-2-0-gaming-headse",
+          "price_display": "R 20,399",
+          "price_raw": 23729,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 107454610
+        },
         {
           "title": "MSI Gamer V1 - AMD Ryzen 5 5500 / GTX 1660 Gaming PC",
           "slug": "msi-gamer-v1-amd-ryzen-5-5500-gtx-1660-gaming-pc",
@@ -1468,6 +1488,26 @@
           "reviews": 0,
           "brand": "MSI",
           "tsin": 96983712
+        },
+        {
+          "title": "Lenovo Slim 5 16AHP10 R5 32GB 1TB with Redragon Ares 2.0 Gaming Headse",
+          "slug": "lenovo-slim-5-16ahp10-r5-32gb-1tb-with-redragon-ares-2-0-gaming-",
+          "price_display": "R 37,259",
+          "price_raw": 43329,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 107455053
+        },
+        {
+          "title": "Lenovo Slim 5 16AHP10 R5 32GB 2TB with Redragon Ares 2.0 Gaming Headse",
+          "slug": "lenovo-slim-5-16ahp10-r5-32gb-2tb-with-redragon-ares-2-0-gaming-",
+          "price_display": "R 43,239",
+          "price_raw": 50279,
+          "rating": 0.0,
+          "reviews": 0,
+          "brand": "No Brand",
+          "tsin": 107455055
         },
         {
           "title": "5-in-1 RGB Gaming Keyboard, Headphones, Speakers, and Mouse Pad Set",
@@ -1480,16 +1520,6 @@
           "tsin": 102649788
         },
         {
-          "title": "Antec Gamer - AMD Ryzen 5 5500 / GTX 1660 Gaming PC",
-          "slug": "antec-gamer-amd-ryzen-5-5500-gtx-1660-gaming-pc",
-          "price_display": "R 14,899",
-          "price_raw": 17000,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "Antec",
-          "tsin": 96956354
-        },
-        {
           "title": "AMD Ryzen 5 5500 HOME PRO GAMER v2.1 Windows 10 Desktop PC",
           "slug": "amd-ryzen-5-5500-home-pro-gamer-v2-1-windows-10-desktop-pc",
           "price_display": "R 18,999",
@@ -1500,49 +1530,27 @@
           "tsin": 96758176
         },
         {
-          "title": "FSP Gamer - AMD Ryzen 5 4500 / GTX 1660 Gaming PC",
-          "slug": "fsp-gamer-amd-ryzen-5-4500-gtx-1660-gaming-pc",
-          "price_display": "R 14,999",
-          "price_raw": 14999,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "FSP",
-          "tsin": 97311224
-        },
-        {
-          "title": "Antec - AMD Ryzen 5 5500 HOME PRO GAMER v3 Windows 10 Desktop PC",
-          "slug": "antec-amd-ryzen-5-5500-home-pro-gamer-v3-windows-10-desktop-pc",
-          "price_display": "R 19,999",
-          "price_raw": 29998,
+          "title": "Lenovo Slim 5 16AHP10 R5 48GB 1TB With Redragon ARES 2.0 Gaming Headse",
+          "slug": "lenovo-slim-5-16ahp10-r5-48gb-1tb-with-redragon-ares-2-0-gaming-",
+          "price_display": "R 42,689",
+          "price_raw": 49639,
           "rating": 0.0,
           "reviews": 0,
-          "brand": "Antec",
-          "tsin": 98794344
-        },
-        {
-          "title": "Antec - AMD Ryzen 5 5500 HOME PRO GAMER v3 Windows 10 Desktop PC",
-          "slug": "antec-amd-ryzen-5-5500-home-pro-gamer-v3-windows-10-desktop-pc",
-          "price_display": "R 19,999",
-          "price_raw": 19999,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "Antec",
-          "tsin": 98794356
-        },
-        {
-          "title": "Ryzen 5 5600X - GTX 1660S 6GB Super Gaming PC",
-          "slug": "ryzen-5-5600x-gtx-1660s-6gb-super-gaming-pc",
-          "price_display": "R 14,999",
-          "price_raw": 14999,
-          "rating": 5.0,
-          "reviews": 1,
-          "brand": "AMD",
-          "tsin": 90031559
+          "brand": "No Brand",
+          "tsin": 107455054
         }
       ]
     }
   ],
   "opportunities": [
+    {
+      "query": "boys toys for 3 year old",
+      "niche": "toys",
+      "quality_score": 54.4,
+      "drift_count": 1,
+      "potential": "MEDIUM",
+      "price_range": "R 139 - R 587"
+    },
     {
       "query": "gaming earbuds with mic",
       "niche": "audio",
@@ -1557,12 +1565,20 @@
       "quality_score": 54.8,
       "drift_count": 2,
       "potential": "MEDIUM",
-      "price_range": "From R 397 - R 169"
+      "price_range": "From R 397 - R 139"
+    },
+    {
+      "query": "beginner gaming pc setup under 10000",
+      "niche": "pc",
+      "quality_score": 43.4,
+      "drift_count": 1,
+      "potential": "MEDIUM",
+      "price_range": "R 56,829 - R 42,689"
     }
   ],
   "summary": {
     "total_queries": 17,
-    "avg_quality": 79.1,
+    "avg_quality": 77.8,
     "high_opportunity_count": 0
   }
 }
